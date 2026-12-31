@@ -4,12 +4,13 @@ I'm the founder of Dragon Company. I build Telegram bots and Mini Apps for shops
 
 ## Live products
 
-- Movie downloader bot — @DonyayeFilmsBot
-- AI assistant bot — @GPT5PlusRoBot
-- Instagram downloader bot — @InstaLorderbot
-- YouTube downloader bot — @YoutubeLordDLBot
-- Telegram ID finder bot — @IR_IDbot
-- Sticker maker bot — @EstickerSazBot
-- Font styler bot — @NameStyler_bot
+- English bots collection channel — https://t.me/DragonApps
+- AI Assistant — @DanlodYarRobot
+- Sticker Maker — @EstickerSazBot
+- Numeric ID Finder (English) — @IR_IDbot
+- Font Maker (English) — @NameStyler_bot
+- Movie downloader — @DonyayeFilmsBot
+- Instagram downloader — @InstaLorderbot
+- YouTube downloader — @YoutubeLordDLBot
 
 Contact: Telegram @IRS0BHAN · LinkedIn https://www.linkedin.com/in/sobhan-oraee-722a24459
